@@ -1,0 +1,6 @@
+{
+  "name": "हजुरआमाको वाइ-फाइ — Grandma's Wi-Fi",
+  "description": "वाइ-फाइ छैन। खाजा धेरै छ। रमाइलो नेपाली २डी कमेडी टाइम-म्यानेजमेन्ट खेल — हजुरआमालाई रिसाउन नदिई, धेरै खाएर ननिदाई, अनलाइन म्याच सुरु हुनुअघि वाइ-फाइ ठीक पार्नुहोस्!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
